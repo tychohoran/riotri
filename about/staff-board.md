@@ -14,10 +14,6 @@ layout: page
 
 * Kaileigh Ahlquist, Co Chair
 
-* Emily Timm
-
-* Rainy Stanford-Cordaro
-
 * Rachel Sholly
 
 * Ashley Anderson
@@ -35,18 +31,6 @@ Lipou \[lee-pu, she/her/hers\] was born and raised in Providence, RI. While grow
 ![RIOT_Kaileigh.jpg](/uploads/RIOT_Kaileigh.jpg)
 
 Kaileigh (they/them/theirs) is a long time Providence-area troublemaker. Kaileigh is passionate about science, art and making the world awesome for everyone, especially trans people. They first participated in RIOT adult Rock camp in 2018. Since then they have been a program participant, fundraiser and volunteer, finally joining the Board in 2024. Kaileigh is part of the band Medium in Mens, formed through a RIOT connection in 2021.
-
-## Emily Timm
-
-![RIOT_Emily.jpeg](/uploads/RIOT_Emily.jpeg)
-
-Emily (she/they) joined the RIOT RI Board in 2025 and currently serves as the Vice Chair. She is a musician with over a decade of experience in the DIY music scene, including touring nationally and in Europe, co-founding an all-ages venue, and currently performing with her slacker punk band, Sun Urchins. Beyond music, she has a background in communications for mission-driven organizations with graphic design and project management expertise.
-
-## Rainy Stanford-Cordaro
-
-![RIOT_Rainy_crop.jpg](/uploads/RIOT_Rainy_crop.jpg)
-
-Rainy Stanford-Cordaro (she/her) began working with RIOT in early 2025 as a drum instructor and band coach. Soon after that she joined the Board and became Secretary, helping keep things on task and on track. A lifelong percussionist, Rainy also plays bass guitar and a number of woodwinds, most of which are big clarinets. She works at an arts nonprofit in Providence and is a member of Extraordinary Rendition Band (ERB). Rainy moved to Rhode Island in 2024 but is originally from Massachusetts, where she was previously involved with Boston Raising Powerful Musicians for a number of years. She apologizes in advance for her pronunciation of Pawtucket.
 
 ## Rachel Sholly
 
@@ -73,25 +57,9 @@ Bio coming soon!
 
 # STAFF
 
-## Ashley Russell
-
-Program Coordinator
-
-![aloe](/uploads/aloe.jpeg)
-
-Ashley (aka Aloe) has been making music in Providence since arriving in 2016, notably with Prior Panic, What Cheer? Brigade, and hir own projects aloelonely and Wolf’s Milk. Ze’s worn many hats at RIOT over those years, from teaching group lessons and volunteering at camp to sitting on the Board of directors starting in 2020. Now in 2024, Aloe is working on staff to plan and resource youth and adult programming which truly serves a community that has shown hir so much opportunity and grace.
-
-## Maddy Wood
-
-Program Associate
-
-![Maddy_guitar_cropped](/uploads/Maddy_guitar_cropped.jpeg)
-
-[Maddy Wood](https://linktr.ee/maddywood25) is a 25-year-old singer/songwriter, performer, composer, and recording artist from Providence, Rhode Island. She has been involved with RIOT as a camper from 2012-2015, and is working this fall to organize the upcoming RIOT programming and events alongside the rest of the team. Maddy is extremely passionate about RIOT and credits it as a major part of the foundation for the artist and woman that she is today. Maddy is currently earning her Masters degree in Composition at the University of Rhode Island, and you can catch her playing shows with her band all over Rhode Island.
-
 ## Crikkett Young
 
-Administrative Coordinator
+Youth Programs Coordinator
 
 ![Crikkett_DTPOC](/uploads/Crikkett_DTPOC.jpeg)
 

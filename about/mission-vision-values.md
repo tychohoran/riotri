@@ -7,11 +7,7 @@ layout: page
 
 # Fall 2026 UPDATE:
 
-[Join us for Karaoke night, Friday October 16th at 7pm!](https://www.eventbrite.com/e/riot-costume-karaoke-fundraiser-tickets-2001429153475)
-
-![2026_boombox_event.jpg](/uploads/2026_boombox_event.jpg)
-
-This fall, in partnership with Providence Student Union, we’re launching our first‑ever AMP’d: Amplifying Music & Power afterschool program! This program is open to all High school age youth and will launch in mid-October. 
+This fall, in partnership with Providence Student Union, we’re launching our first‑ever AMP’d: Amplifying Music & Power afterschool program! This program is open to all High school age youth and runs through December. 
 
 We are gearing up for a middle school age youth camp summer 2027! Volunteer coordination, fundraising and planning will ramp up over the next several months.
 

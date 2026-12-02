@@ -4,8 +4,7 @@ permalink: "/about/"
 position: 0
 Has Subpages Embedded: true
 Header Button:
-  Text: Costume Karaoke Fundraiser October 16th! Buy tickets here!
-  URL: https://www.eventbrite.com/e/riot-costume-karaoke-fundraiser-tickets-2001429153475
+  Text: Middle School Camp coming soon in Summer 2027!
 Slideshow Images:
 - "/uploads/RiotRI-Picture.jpg"
 - "/uploads/RiotRI-Picture2.jpg"
