@@ -32,30 +32,26 @@ Camp tuition includes lunch and snacks, instruments/equipment to use on-site, an
 
 ## Camp Schedule: 
 
-**Monday, July 26 – Friday, July 30, 2027, 9:00 a.m. - 5:00 p.m.**
+# **Monday, July 26 – Friday, July 30, 2027, 9:00 a.m. - 5:00 p.m.**
+# at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
 
-at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
-
-**Showcase: Saturday, July 31, 2027, 2:00 p.m.**
+# **Showcase: Saturday, July 31, 2027, 2:00 p.m.**
 
 ## Registration + Tuition:
 
-**Full Tuition: $525**
+# **Full Tuition: $525**
+# Capacity is limited to the first 50 campers who register. $50 Tuition deposit due with application. Deposit may be waived on an as-needed basis.
+# **Reduced Tuition Rates available.** No camper turned away for lack of funds.
 
-Capacity is limited to the first 50 campers who register. $50 Tuition deposit due with application. Deposit may be waived on an as-needed basis.
+## In Campers' Own Words
 
-**Reduced Tuition Rates available.** No camper turned away for lack of funds.
+# "You’re going to have a lot of fun and make some great friends and memories!!"
 
+# "you’ll have a fun time and always feel safe"
 
-**In Campers' Own Words**
+# "Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
 
-"You’re going to have a lot of fun and make some great friends and memories!!"
-
-"you’ll have a fun time and always feel safe"
-
-"Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
-
-"don’t be afraid to be yourself, that’s the best you"
+# "don’t be afraid to be yourself, that’s the best you"
 
 ## LESSONS
 
