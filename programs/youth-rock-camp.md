@@ -29,6 +29,8 @@ In addition to all this, campers will have the opportunity to meet other girls, 
 Camp tuition includes lunch and snacks, instruments/equipment to use on-site, and all programming.
 
 **Our 2027 Youth Rock Camp session is open to youth entering grades 6 through 9.** Spaces are available for a limited number of high school students interested in serving as interns / youth mentors.
+![42734567405_f2dfeeddba_c.jpg](/uploads/42734567405_f2dfeeddba_c.jpg)
+
 
 # Camp Schedule: 
 
@@ -36,7 +38,7 @@ Camp tuition includes lunch and snacks, instruments/equipment to use on-site, an
 at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
 
 ## Showcase: Saturday, July 31, 2027, 2:00 p.m.
-![28850530267_793e0bb006_c.jpg](/uploads/28850530267_793e0bb006_c.jpg)
+![48366281551_edefec8eb4_c.jpg](/uploads/48366281551_edefec8eb4_c.jpg)
 
 # Registration + Tuition:
 
@@ -44,15 +46,15 @@ at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
 Capacity is limited to the first 50 campers who register. $50 Tuition deposit due with application. Deposit may be waived on an as-needed basis.
 
 **Reduced Tuition Rates available.** No camper turned away for lack of funds.
-![42734567405_f2dfeeddba_c.jpg](/uploads/42734567405_f2dfeeddba_c.jpg)
 
 # In Campers' Own Words
 
 ## "You’re going to have a lot of fun and make some great friends and memories!!"
+![41977300580_c84a022d1e_c.jpg](/uploads/41977300580_c84a022d1e_c.jpg)!
 ## "you’ll have a fun time and always feel safe"
 ## "Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
+[42882725785_c5491b44cc_c.jpg](/uploads/42882725785_c5491b44cc_c.jpg)
 ## "don’t be afraid to be yourself, that’s the best you"
-![41977300580_c84a022d1e_c.jpg](/uploads/41977300580_c84a022d1e_c.jpg)![42882725785_c5491b44cc_c.jpg](/uploads/42882725785_c5491b44cc_c.jpg)
 
 # A DAY AT CAMP
 ## LESSONS
@@ -73,8 +75,10 @@ Throughout the week, workshops are held on a variety of interesting, helpful, an
 ## LUNCHTIME PERFORMANCES
 
 Each day during the lunch break, a visiting artist or band plays a live set, then sticks around to take questions from the group. Past performers have included: Roz Raskin & the Ricecakes; Gertrude Atherton; Becky Bass; FINE.; Scarce; and more!
+![43567723495_a52a3202d1_c.jpg](/uploads/43567723495_a52a3202d1_c.jpg)![44477433331_cacce58161_c.jpg](/uploads/44477433331_cacce58161_c.jpg)
 
 # FINAL SHOWCASE
 
 ## At the end of the camp week, camper bands perform their original songs at a showcase concert for friends, family, and fans.
-![48366281551_edefec8eb4_c.jpg](/uploads/48366281551_edefec8eb4_c.jpg)
+
+![28850530267_793e0bb006_c.jpg](/uploads/28850530267_793e0bb006_c.jpg)
