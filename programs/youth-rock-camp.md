@@ -36,12 +36,14 @@ Camp tuition includes lunch and snacks, instruments/equipment to use on-site, an
 # at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
 
 # **Showcase: Saturday, July 31, 2027, 2:00 p.m.**
+![28850530267_793e0bb006_c.jpg](/uploads/28850530267_793e0bb006_c.jpg)
 
 ## Registration + Tuition:
 
 # **Full Tuition: $525**
 # Capacity is limited to the first 50 campers who register. $50 Tuition deposit due with application. Deposit may be waived on an as-needed basis.
 # **Reduced Tuition Rates available.** No camper turned away for lack of funds.
+![42734567405_f2dfeeddba_c.jpg](/uploads/42734567405_f2dfeeddba_c.jpg)
 
 ## In Campers' Own Words
 
@@ -49,18 +51,22 @@ Camp tuition includes lunch and snacks, instruments/equipment to use on-site, an
 # "you’ll have a fun time and always feel safe"
 # "Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
 # "don’t be afraid to be yourself, that’s the best you"
+![41977300580_c84a022d1e_c.jpg](/uploads/41977300580_c84a022d1e_c.jpg)![42882725785_c5491b44cc_c.jpg](/uploads/42882725785_c5491b44cc_c.jpg)
 
 ## LESSONS
 
 Participants choose one instrument for the week: drums, bass, guitar, vocals, or keyboards. All instruction happens in small group lessons and is led by experienced and enthusiastic teaching artists from the RI music community.
+![29539593757_71195dbbc1_c.jpg](/uploads/29539593757_71195dbbc1_c.jpg)![30607962868_491fef4625_c.jpg](/uploads/30607962868_491fef4625_c.jpg)
 
 ## BAND PRACTICE
 
 On the first day, everyone meets their band. The bands practice every day, guided by their Band Coach and Band Counselor. Throughout the week, band members work together to write a song and practice playing as an ensemble. Band Coaches help with the songwriting process, facilitate rehearsals, and answer musical  questions as necessary. Band Counselors guide campers in their collaboration and help with any bumps along the way.
+![43695989702_5d60f51b52_c.jpg](/uploads/43695989702_5d60f51b52_c.jpg)![29872742988_e0f93a1e14_c.jpg](/uploads/29872742988_e0f93a1e14_c.jpg)
 
 ## WORKSHOPS
 
 Throughout the week, workshops are held on a variety of interesting, helpful, and fun topics! Some workshops we’ve had in the past include: Songwriting; Screenprinting & Band Art; Image & Identity; Performance Anxiety & Body Confidence; Media Literacy; Relational Aggression (Bullying); Self-Defense; and Zine-making.
+![41977310170_9cfe3ab62b_c.jpg](/uploads/41977310170_9cfe3ab62b_c.jpg)
 
 ## LUNCHTIME PERFORMANCES
 
@@ -69,4 +75,4 @@ Each day during the lunch break, a visiting artist or band plays a live set, the
 ## FINAL SHOWCASE
 
 **At the end of the camp week, camper bands perform their original songs at a showcase concert for friends, family, and fans.**
-
+![48366281551_edefec8eb4_c.jpg](/uploads/48366281551_edefec8eb4_c.jpg)
