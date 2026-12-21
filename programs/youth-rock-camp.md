@@ -72,9 +72,9 @@ Throughout the week, workshops are held on a variety of interesting, helpful, an
 
 ## LUNCHTIME PERFORMANCES
 
-Each day during the lunch break, a visiting artist or band plays a live set, then sticks around to take questions from the group. Past performers have included: Roz Raskin & the Ricecakes; Becky Bass; FINE.; Scarce; 5th Elament; Arch Cape; Malportado Kids; and more!
+Each day during the lunch break, a visiting artist or band plays a live set, then sticks around to take questions from the group. Past performers have included: Roz Raskin & the Ricecakes; Gertrude Atherton; Becky Bass; FINE.; Scarce; and more!
 
 # FINAL SHOWCASE
 
-# At the end of the camp week, camper bands perform their original songs at a showcase concert for friends, family, and fans.
+## At the end of the camp week, camper bands perform their original songs at a showcase concert for friends, family, and fans.
 ![48366281551_edefec8eb4_c.jpg](/uploads/48366281551_edefec8eb4_c.jpg)

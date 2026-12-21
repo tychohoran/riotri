@@ -5,7 +5,7 @@ position: 0
 layout: page
 ---
 
-**Registration for Youth Rock Camp 2027 officially opens on Tuesday 12/15/26 at 12:00 PM!** More information about registration follows below. For general information about what happens at Youth Rock Camp, visit our [Youth Rock Camp info page](/programs/youth-rock-camp).
+**Registration for Youth Rock Camp 2027 officially opens on Friday 1/1/2027 at 12:00 PM!** More information about registration follows below. For general information about what happens at Youth Rock Camp, visit our [Youth Rock Camp info page](/programs/youth-rock-camp).
  
 # Summer 2027
 
