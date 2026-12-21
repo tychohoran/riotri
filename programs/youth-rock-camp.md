@@ -19,8 +19,8 @@ Slideshow Images:
 layout: page
 ---
 
-## WHAT IS YOUTH ROCK CAMP?
-**RIOT RI’s Youth Rock Camp is a week-long day camp offered to girls, trans and gender expansive youth. Beginners and experienced music students are equally welcome!**
+# WHAT IS YOUTH ROCK CAMP?
+## RIOT RI’s Youth Rock Camp is a week-long day camp offered to girls, trans and gender expansive youth. Beginners and experienced music students are equally welcome!
 
 Campers of all skill levels will: learn guitar, bass, drums, keyboards, or vocals; form a band, create a band name and logo; collaboratively write an original song; AND perform at the final Youth Rock Camp Showcase for friends, family, and fans!
 
@@ -30,29 +30,31 @@ Camp tuition includes lunch and snacks, instruments/equipment to use on-site, an
 
 **Our 2027 Youth Rock Camp session is open to youth entering grades 6 through 9.** Spaces are available for a limited number of high school students interested in serving as interns / youth mentors.
 
-## Camp Schedule: 
+# Camp Schedule: 
 
-# **Monday, July 26 – Friday, July 30, 2027, 9:00 a.m. - 5:00 p.m.**
-# at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
+## Monday, July 26 – Friday, July 30, 2027, 9:00 a.m. - 5:00 p.m.
+at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
 
-# **Showcase: Saturday, July 31, 2027, 2:00 p.m.**
+## Showcase: Saturday, July 31, 2027, 2:00 p.m.
 ![28850530267_793e0bb006_c.jpg](/uploads/28850530267_793e0bb006_c.jpg)
 
-## Registration + Tuition:
+# Registration + Tuition:
 
-# **Full Tuition: $525**
-# Capacity is limited to the first 50 campers who register. $50 Tuition deposit due with application. Deposit may be waived on an as-needed basis.
-# **Reduced Tuition Rates available.** No camper turned away for lack of funds.
+## **Full Tuition: $525**
+Capacity is limited to the first 50 campers who register. $50 Tuition deposit due with application. Deposit may be waived on an as-needed basis.
+
+**Reduced Tuition Rates available.** No camper turned away for lack of funds.
 ![42734567405_f2dfeeddba_c.jpg](/uploads/42734567405_f2dfeeddba_c.jpg)
 
-## In Campers' Own Words
+# In Campers' Own Words
 
-# "You’re going to have a lot of fun and make some great friends and memories!!"
-# "you’ll have a fun time and always feel safe"
-# "Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
-# "don’t be afraid to be yourself, that’s the best you"
+## "You’re going to have a lot of fun and make some great friends and memories!!"
+## "you’ll have a fun time and always feel safe"
+## "Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
+## "don’t be afraid to be yourself, that’s the best you"
 ![41977300580_c84a022d1e_c.jpg](/uploads/41977300580_c84a022d1e_c.jpg)![42882725785_c5491b44cc_c.jpg](/uploads/42882725785_c5491b44cc_c.jpg)
 
+# A DAY AT CAMP
 ## LESSONS
 
 Participants choose one instrument for the week: drums, bass, guitar, vocals, or keyboards. All instruction happens in small group lessons and is led by experienced and enthusiastic teaching artists from the RI music community.
@@ -72,7 +74,7 @@ Throughout the week, workshops are held on a variety of interesting, helpful, an
 
 Each day during the lunch break, a visiting artist or band plays a live set, then sticks around to take questions from the group. Past performers have included: Roz Raskin & the Ricecakes; Becky Bass; FINE.; Scarce; 5th Elament; Arch Cape; Malportado Kids; and more!
 
-## FINAL SHOWCASE
+# FINAL SHOWCASE
 
-**At the end of the camp week, camper bands perform their original songs at a showcase concert for friends, family, and fans.**
+# At the end of the camp week, camper bands perform their original songs at a showcase concert for friends, family, and fans.
 ![48366281551_edefec8eb4_c.jpg](/uploads/48366281551_edefec8eb4_c.jpg)
