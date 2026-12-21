@@ -50,10 +50,10 @@ Capacity is limited to the first 50 campers who register. $50 Tuition deposit du
 # In Campers' Own Words
 
 ## "You’re going to have a lot of fun and make some great friends and memories!!"
-![41977300580_c84a022d1e_c.jpg](/uploads/41977300580_c84a022d1e_c.jpg)!
+![41977300580_c84a022d1e_c.jpg](/uploads/41977300580_c84a022d1e_c.jpg)
 ## "you’ll have a fun time and always feel safe"
 ## "Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
-[42882725785_c5491b44cc_c.jpg](/uploads/42882725785_c5491b44cc_c.jpg)
+![42882725785_c5491b44cc_c.jpg](/uploads/42882725785_c5491b44cc_c.jpg)
 ## "don’t be afraid to be yourself, that’s the best you"
 
 # A DAY AT CAMP
