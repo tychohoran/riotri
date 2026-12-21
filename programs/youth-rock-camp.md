@@ -46,11 +46,8 @@ Camp tuition includes lunch and snacks, instruments/equipment to use on-site, an
 ## In Campers' Own Words
 
 # "You’re going to have a lot of fun and make some great friends and memories!!"
-
 # "you’ll have a fun time and always feel safe"
-
 # "Riot is an amazing experience, it only gets better as you get further into the weeks and you start to know everybody better."
-
 # "don’t be afraid to be yourself, that’s the best you"
 
 ## LESSONS
