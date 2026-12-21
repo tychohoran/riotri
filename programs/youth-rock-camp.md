@@ -26,6 +26,8 @@ Campers of all skill levels will: learn guitar, bass, drums, keyboards, or vocal
 
 In addition to all this, campers will have the opportunity to meet other girls, trans, and gender expansive youth, musicians, and mentors, and participate in enrichment activities such as workshops on media literacy, and screen-printing their own band t-shirts!
 
+Camp tuition includes lunch and snacks, instruments/equipment to use on-site, and all programming.
+
 **Our 2027 Youth Rock Camp session is open to youth entering grades 6 through 9.** Spaces are available for a limited number of high school students interested in serving as interns / youth mentors.
 
 ## Camp Schedule: 
