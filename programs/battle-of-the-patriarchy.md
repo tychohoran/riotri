@@ -1,7 +1,7 @@
 ---
 title: Battle of the Patriarchy
 published: false
-position: 10
+position: 9
 Has Visible Header: true
 Thumbnail Image: "/uploads/adult-rock-camp-3.jpg"
 layout: page

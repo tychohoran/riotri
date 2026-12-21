@@ -1,6 +1,6 @@
 ---
 title: Adult Rock Camp
-position: 0
+position: 1
 Has Visible Header: true
 Description: Adult Rock Camp (ARC) is a weekend day camp in Pawtucket, RI that provides
   an opportunity for women, trans, and gender-expansive individuals 18+ to let loose
