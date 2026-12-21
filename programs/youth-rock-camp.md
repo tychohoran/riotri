@@ -71,6 +71,7 @@ On the first day, everyone meets their band. The bands practice every day, guide
 
 Throughout the week, workshops are held on a variety of interesting, helpful, and fun topics! Some workshops we’ve had in the past include: Songwriting; Screenprinting & Band Art; Image & Identity; Performance Anxiety & Body Confidence; Media Literacy; Relational Aggression (Bullying); Self-Defense; and Zine-making.
 ![41977310170_9cfe3ab62b_c.jpg](/uploads/41977310170_9cfe3ab62b_c.jpg)
+![43567722825_1818861824_c.jpg](/uploads/43567722825_1818861824_c.jpg)
 
 ## LUNCHTIME PERFORMANCES
 
