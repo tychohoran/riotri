@@ -5,33 +5,21 @@ position: 0
 layout: page
 ---
 
-**Registration for Youth Rock Camp 2023 officially opens on Monday 2/28/22 at 12:00 PM!** More information about registration follows below. For general information about what happens at Youth Rock Camp, visit our [Youth Rock Camp info page](/programs/youth-rock-camp).
-
+**Registration for Youth Rock Camp 2027 officially opens on Tuesday 12/15/26 at 12:00 PM!** More information about registration follows below. For general information about what happens at Youth Rock Camp, visit our [Youth Rock Camp info page](/programs/youth-rock-camp).
  
-# Session 1
+# Summer 2027
 
-DATE TBA: for campers ages 14-18 years old (in or entering high school in fall of 2023, 9th-12th grade)  
-*La registración para el campamento de música de Verano para juventud (chicas, juventud trans y de género expansivo) ya está abierta! 
-1ra Sesión para edades de 14 – 18 años – 2023: *
-
-## [SESSION 1 APPLICATION]
-
-# Session 2
-
-DATE TBA: for campers ages 10-13 years old (in or entering middle school in fall of 2023, 5th-8th grade)  
+JULY 26 - 31: For campers (girls, trans and gender expansive youth) entering grades 6 – 9 in fall of 2027
 *La registración para el campamento de música de Verano para juventud (chicas, juventud trans y de género expansivo) ya está abierta!  
-2nda Sesión para edades de 10 – 13 años – 2023: *
+para estudiantes entrando grados 6 a 9: *
 
-## [SESSION 2 APPLICATION]
+## [YOUTH ROCK CAMPER APPLICATION](https://forms.gle/UUtc7hW9XwQ4wr6g8)
 
- 
-**Please note:** If your camper is not with you when you complete your registration, you may still submit the form. The camper’s section (About Music & More!) does **not** have to be completed to register. A link to this section will be included in your application confirmation email, and the camper may complete it by the registration deadline (the sooner, the better!).
+# TUITION DEPOSIT PAYMENT
 
-# TUITION PAYMENT
+A tuition deposit of $50 is due with the registration form. Payment instructions and links are included in the form. We accept PayPal, Zelle, and payment by US Mail (check or money order).
 
-Once you have filled out a camp application, please click the “APPLICATION FEE PAYMENT” button below to pay the $10 application fee safely and securely via PayPal (Please **do not** pay via Mightycause–thanks!).
-
-## [APPLICATION FEE PAYMENT](https://www.paypal.com/donate/?hosted_button_id=MZ37E35ZYJLBS)
+## [TUITION DEPOSIT PAYMENT](https://www.paypal.com/ncp/payment/8XDVZ6K582ZJN)
 
 ## [FULL PAY TUITION](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZVAL4UJ7S3R8N)
 
@@ -39,7 +27,7 @@ Once you have filled out a camp application, please click the “APPLICATION FEE
 
 ## [PARTIAL PAY TUITION 80% SCHOLARSHIP](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=AKSCRDZY9LR26)
 
-**Once you have received official notification that your child has been accepted into camp, you can make your tuition payment one of two ways:**
+**Once you have received official notification that your child has been accepted into camp, you can make your tuition payment one of the following three ways:**
 * **Mail a check** made out to “RIOT RI” 763 Westminster St, Providence RI 02903. Please include your camper’s name on the memo line
 * Pay safely and securely online **using a debit/credit card or PayPal account via the above links**
 
