@@ -33,13 +33,17 @@ Camp tuition includes lunch and snacks, instruments/equipment to use on-site, an
 ## Camp Schedule: 
 
 **Monday, July 26 – Friday, July 30, 2027, 9:00 a.m. - 5:00 p.m.**
+
 at the RI Philharmonic Music School, 667 Waterman Ave., East Providence, RI
+
 **Showcase: Saturday, July 31, 2027, 2:00 p.m.**
 
 ## Registration + Tuition:
 
 **Full Tuition: $525**
+
 Capacity is limited to the first 50 campers who register. $50 Tuition deposit due with application. Deposit may be waived on an as-needed basis.
+
 **Reduced Tuition Rates available.** No camper turned away for lack of funds.
 
 
