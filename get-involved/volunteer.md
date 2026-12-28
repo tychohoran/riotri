@@ -3,8 +3,8 @@ title: Volunteer
 position: 1
 Has Visible Header: true
 Header Button:
-  Text: VOLUNTEER FOR ADULT ROCK CAMP 2025!
-  URL: https://forms.gle/iNrwFdJoJ1ytK5CU8
+  Text: Join our mailing list!
+  URL: https://eepurl.com/i0FcZk
 Thumbnail Image: "/uploads/volunteer.jpg"
 Slideshow Images:
 - "/uploads/volunteer.jpg"
