@@ -6,9 +6,8 @@ Description: Youth Rock Camp is an intensive one-week day camp offered to girls,
   and gender expansive youth, ages 10-18. Campers of all skill levels will learn guitar,
   bass, drums, keyboard, or vocals; form a band; write a song; and perform in a showcase!
 Header Button:
-  Text: |-
-    Register for Youth Rock Camp 2027!
-    [coming soon]
+  Text: Be the first to get the news!
+  URL: https://eepurl.com/i0FcZk
 Thumbnail Image: "/uploads/youth-rock-camp.jpeg"
 Slideshow Images:
 - "/uploads/youth-rock-camp.jpeg"

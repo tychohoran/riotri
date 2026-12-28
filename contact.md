@@ -2,6 +2,9 @@
 title: Contact
 permalink: "/contact/"
 position: 3
+Header Button:
+  Text: Join our Mailing list!
+  URL: https://eepurl.com/i0FcZk
 layout: hub
 ---
 
